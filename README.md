@@ -240,8 +240,13 @@ GND  -----| GND           |
 
 ---
 
-## Expected Output
+## Output
+
 <img width="589" height="497" alt="image" src="https://github.com/user-attachments/assets/a44d20cf-2d49-464d-9ff1-9d8be34b09aa" />
+
+
+<img width="3072" height="4096" alt="WhatsApp Image 2026-12-02 at 10 06 39 AM" src="https://github.com/user-attachments/assets/e8e284be-5cc9-41eb-b512-8b70c473f5ac" />
+
 
 
 ### Bright Condition
